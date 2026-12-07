@@ -44,7 +44,7 @@ Understand a financial institution’s business, teams and talent needs before a
 - **当前局限 / Current limitations**：公开资料可能过期或不完整；限定范围的 Mapping 不等于完整组织架构，关键判断仍需核实。
   Public material may be incomplete or dated. A scoped people map is not a complete organisation chart, and key findings still need checking.
 
-[详细说明与流程 / Guide and workflow](skills/fs-client-research/) · [更新记录 / Changelog](skills/fs-client-research/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/fs-client-research-2026.12.07/fs-client-research.zip)**
+[详细说明与流程 / Guide and workflow](fs-client-research/) · [更新记录 / Changelog](fs-client-research/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/fs-client-research-2026.12.07/fs-client-research.zip)**
 
 ### FS Case Research · DeepSeek
 
@@ -64,7 +64,7 @@ Turn a search brief into a source-company universe and a practical sourcing plan
 - **当前局限 / Current limitations**：方案依赖 brief 的质量；建议的检索不等于已经执行，来源公司也不能直接证明个人胜任。
   The plan depends on the brief. Proposed searches are not completed searches, and a source company does not establish individual fit.
 
-[详细说明与流程 / Guide and workflow](skills/fs-case-research/) · [更新记录 / Changelog](skills/fs-case-research/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/fs-case-research-2026.12.07/fs-case-research.zip)**
+[详细说明与流程 / Guide and workflow](fs-case-research/) · [更新记录 / Changelog](fs-case-research/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/fs-case-research-2026.12.07/fs-case-research.zip)**
 
 ### Talent Mapping · DeepSeek
 
@@ -84,7 +84,7 @@ Reconcile scattered people records into a team and function map that a recruiter
 - **当前局限 / Current limitations**：同名、过期资料和不完整经历仍需核实；查到的人数不是团队总人数，也不会自动写回 ATS。
   Same-name records, dated material and incomplete histories still need checking. People found are not total headcount, and there is no automatic ATS writeback.
 
-[详细说明与流程 / Guide and workflow](skills/talent-mapping/) · [更新记录 / Changelog](skills/talent-mapping/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/talent-mapping-2026.12.07/talent-mapping.zip)**
+[详细说明与流程 / Guide and workflow](talent-mapping/) · [更新记录 / Changelog](talent-mapping/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/talent-mapping-2026.12.07/talent-mapping.zip)**
 
 ### Contact Finding · DeepSeek
 
@@ -104,7 +104,7 @@ Check existing contact channels and supplement them with explicitly published pr
 - **当前局限 / Current limitations**：不能保证找到可用渠道，不猜测遮蔽值，不自动联系本人；真实联系值只应出现在获授权的私有结果中。
   A usable channel is not guaranteed. The tool does not guess masked values or contact people automatically; actual values belong only in authorised private results.
 
-[详细说明与流程 / Guide and workflow](skills/contact-finding/) · [更新记录 / Changelog](skills/contact-finding/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/contact-finding-2026.12.07/contact-finding.zip)**
+[详细说明与流程 / Guide and workflow](contact-finding/) · [更新记录 / Changelog](contact-finding/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/contact-finding-2026.12.07/contact-finding.zip)**
 
 ### Candidate Bullet Points · DeepSeek
 
@@ -124,7 +124,7 @@ Turn a CV and interview notes into candidate recommendation bullets a client can
 - **当前局限 / Current limitations**：材料不足时不能补造业绩或意愿；推荐理由仍由顾问确认，邮件不会自动发送。
   Missing evidence cannot be filled with invented achievements or intentions. The recruiter confirms the recommendation; emails are not sent automatically.
 
-[详细说明与流程 / Guide and workflow](skills/candidate-bullet-points/) · [更新记录 / Changelog](skills/candidate-bullet-points/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/candidate-bullet-points-2026.12.07/candidate-bullet-points.zip)**
+[详细说明与流程 / Guide and workflow](candidate-bullet-points/) · [更新记录 / Changelog](candidate-bullet-points/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/candidate-bullet-points-2026.12.07/candidate-bullet-points.zip)**
 
 ### Eric 中文写作 / Chinese Writing
 
@@ -144,7 +144,7 @@ Apply my Chinese writing preferences to clear, grounded emails, reports and expl
 - **当前局限 / Current limitations**：规则体现我的个人偏好，不适合所有作者；不替代事实核查，公开包不含私人声音样本，也不包含模型或执行服务。
   The rules reflect my preferences and will not suit every writer. They do not replace fact-checking; the public package excludes private voice samples and includes no model or execution service.
 
-[详细说明与流程 / Guide and workflow](skills/eric-writing-zh/) · [更新记录 / Changelog](skills/eric-writing-zh/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/eric-writing-zh-2026.12.07/eric-writing-zh.zip)**
+[详细说明与流程 / Guide and workflow](eric-writing-zh/) · [更新记录 / Changelog](eric-writing-zh/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/eric-writing-zh-2026.12.07/eric-writing-zh.zip)**
 
 ### Eric 英文写作 / English Writing
 
@@ -164,35 +164,34 @@ Apply my English writing preferences to explain work and judgement in natural, p
 - **当前局限 / Current limitations**：流畅不代表事实正确；专业术语与歧义仍需作者核对。这是写作规则包，未声称已接入 DeepSeek 运行环境。
   Fluency does not establish accuracy; specialist terms and ambiguity still need author review. This is an instruction package, not a claimed DeepSeek runtime integration.
 
-[详细说明与流程 / Guide and workflow](skills/eric-writing-en/) · [更新记录 / Changelog](skills/eric-writing-en/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/eric-writing-en-2026.12.07/eric-writing-en.zip)**
+[详细说明与流程 / Guide and workflow](eric-writing-en/) · [更新记录 / Changelog](eric-writing-en/CHANGELOG.md) · **[下载当前 ZIP / Download](https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/eric-writing-en-2026.12.07/eric-writing-en.zip)**
 
 ## 文件结构 / Repository structure
 
-这个仓库是主文件夹，skills 下每个工具有自己的目录。进入工具目录即可看到详细介绍；流程图、例子与使用边界都放在这里。执行规则与更新记录分别保留，方便比较每次改动。
+这个仓库是主文件夹，根目录下每个工具有自己的文件夹。进入工具目录即可看到详细介绍；流程图、例子与使用边界都放在这里。执行规则与更新记录分别保留，方便比较每次改动。
 
-The repository is the main folder, with a separate directory for each tool under skills. Open a tool directory for its detailed guide, diagrams, examples and boundaries. Instructions and update history are kept separately so changes are easy to follow.
+The repository is the main folder, with a separate folder for each tool directly at the root. Open a tool directory for its detailed guide, diagrams, examples and boundaries. Instructions and update history are kept separately so changes are easy to follow.
 
 ```text
 Starsucks-Recruiter-Toolkit/
 ├── README.md                 # Toolkit introduction / 总介绍
 ├── CHANGELOG.md              # Toolkit changes / 整体更新记录
-├── skills/
-│   ├── fs-client-research/
-│   ├── fs-case-research/
-│   ├── talent-mapping/
-│   ├── contact-finding/
-│   ├── candidate-bullet-points/
-│   ├── eric-writing-zh/
-│   └── eric-writing-en/
-├── assets/                   # Shared workflow images / 流程图
+├── fs-client-research/
+├── fs-case-research/
+├── talent-mapping/
+├── contact-finding/
+├── candidate-bullet-points/
+├── eric-writing-zh/
+├── eric-writing-en/
 ├── downloads/                # Published ZIP copies / 发布包
 └── docs/MAINTAINING.md        # Update procedure / 维护方法
 
-skills/<tool-name>/
-├── README.md                 # Bilingual guide / 双语详细说明
+<tool-name>/
+├── README.md                 # Description and usage / 介绍与使用说明
+├── CHANGELOG.md              # Update history / 更新记录
 ├── SKILL.md                  # Instructions for the AI / 执行指令
-├── CHANGELOG.md              # Changes to this tool / 本工具更新记录
 ├── index.html                # HTML guide / HTML 阅读版
+├── assets/                   # This tool’s workflow diagrams / 本工具流程图
 └── ...                       # Supporting files, where needed / 所需配套文件
 ```
 

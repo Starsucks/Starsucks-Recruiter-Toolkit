@@ -2,6 +2,16 @@
 
 [返回首页 / Back to the homepage](README.md)
 
+## 2026-12-07 · 2026.12.07-docs.2 · 七项工具直接放在根目录 / Seven tool folders at the root
+
+按 Eric 的要求，七个工具文件夹从 skills 下完整移到仓库根目录，各自集中存放详细介绍、使用说明、更新记录和流程图。取消中间层，修正首页、返回链接、维护说明和目录示意；原历史记录保留。
+
+At Eric’s request, all seven tool folders have moved from skills to the repository root. Each contains its detailed description, usage guide, changelog and workflow diagrams. The intermediate directory is removed, and homepage links, return navigation, maintenance instructions and the directory illustration are updated. Historical entries are retained.
+
+这是目录与文档调整，七个 ZIP、十四张流程图的内容、执行指令和配套代码没有变化。
+
+This is a directory and documentation change. The seven ZIP files, the contents of all fourteen diagrams, instructions and supporting code are unchanged.
+
 ## 2026-12-07 · 2026.12.07-docs.1 · 首页与文档结构 / Homepage and documentation
 
 首页现在先介绍 Eric Yuxiao Zhu 作为 Recruiter 搭建个人 AI native recruitment 系统的缘起，以及不定期公开实用工具的目的。七项工具分别简述设计理念、如何使用、目标和当前局限。详细流程图继续保留在各工具目录，避免首页变成全部说明的长篇堆叠。
@@ -28,10 +38,10 @@ The research tools require a compatible DeepSeek API runner; the writing instruc
 
 ## 各工具的更新记录 / Tool histories
 
-- [FS Client Research](skills/fs-client-research/CHANGELOG.md)
-- [FS Case Research](skills/fs-case-research/CHANGELOG.md)
-- [Talent Mapping](skills/talent-mapping/CHANGELOG.md)
-- [Contact Finding](skills/contact-finding/CHANGELOG.md)
-- [Candidate Bullet Points](skills/candidate-bullet-points/CHANGELOG.md)
-- [Eric 中文写作 / Chinese Writing](skills/eric-writing-zh/CHANGELOG.md)
-- [Eric 英文写作 / English Writing](skills/eric-writing-en/CHANGELOG.md)
+- [FS Client Research](fs-client-research/CHANGELOG.md)
+- [FS Case Research](fs-case-research/CHANGELOG.md)
+- [Talent Mapping](talent-mapping/CHANGELOG.md)
+- [Contact Finding](contact-finding/CHANGELOG.md)
+- [Candidate Bullet Points](candidate-bullet-points/CHANGELOG.md)
+- [Eric 中文写作 / Chinese Writing](eric-writing-zh/CHANGELOG.md)
+- [Eric 英文写作 / English Writing](eric-writing-en/CHANGELOG.md)

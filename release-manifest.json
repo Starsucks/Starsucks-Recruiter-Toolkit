@@ -164,7 +164,16 @@
     }
   ],
   "runtime_scope": "runtime_version applies to the five research tools; writing skills are instruction-only",
-  "documentation_revision": "2026.12.07-docs.1",
-  "documentation_layout": "toolkit purpose and seven-tool overview; one bilingual guide and changelog per skill",
-  "documentation_update_changes_packages": false
+  "documentation_revision": "2026.12.07-docs.2",
+  "documentation_layout": "One folder per tool directly at the repository root, with bilingual guide, changelog and workflow diagrams.",
+  "documentation_update_changes_packages": false,
+  "tool_directories": {
+    "fs-client-research": "fs-client-research/",
+    "fs-case-research": "fs-case-research/",
+    "talent-mapping": "talent-mapping/",
+    "contact-finding": "contact-finding/",
+    "candidate-bullet-points": "candidate-bullet-points/",
+    "eric-writing-zh": "eric-writing-zh/",
+    "eric-writing-en": "eric-writing-en/"
+  }
 }
