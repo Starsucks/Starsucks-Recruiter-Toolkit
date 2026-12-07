@@ -1,5 +1,7 @@
 # Candidate Bullet Points · DeepSeek
 
+[Toolkit 首页 / Toolkit home](../../README.md) · [完整更新记录 / Full changelog](CHANGELOG.md)
+
 把候选人的经历与面试笔记，写成客户容易读懂的中英文推荐要点。
 
 Turn a candidate’s experience and interview notes into clear Chinese and English recommendation bullets for a client.
@@ -97,3 +99,13 @@ The latest package change only clarifies the need for a compatible runner and ca
 ZIP SHA-256: `45e7db6c920cccdb3e3cb3e586c9e39cf9da1dfd8c8b61813f11de72cbe813cf`
 
 源内容指纹 / Source fingerprint: `a5f840ddddfb1854b020768fc3a46484432c8a4d2596ddf62647544e15943ef1`
+
+## 最近的文档更新 / Latest documentation update
+
+2026-12-07 · 2026.12.07-docs.1
+
+本次更新补上独立更新记录，并在详细说明中增加导航。工具在首页的介绍改为设计理念、用法、目标和当前局限，方便猎头选择。Skill 指令、运行方式和已发布 ZIP 没有变化，无需为这次文档修改重新下载。
+
+This update adds a dedicated changelog and navigation to the detailed guide. The homepage now summarises the design, use, goal and current limitations to help recruiters choose. Skill instructions, runtime behaviour and published ZIP files are unchanged; this documentation update does not require another download.
+
+[查看完整更新记录 / Read the full changelog](CHANGELOG.md)
