@@ -163,5 +163,8 @@
       "change": "Omit private voice passages and unpublished project context; retain general editorial guidance."
     }
   ],
-  "runtime_scope": "runtime_version applies to the five research tools; writing skills are instruction-only"
+  "runtime_scope": "runtime_version applies to the five research tools; writing skills are instruction-only",
+  "documentation_revision": "2026.12.07-docs.1",
+  "documentation_layout": "toolkit purpose and seven-tool overview; one bilingual guide and changelog per skill",
+  "documentation_update_changes_packages": false
 }
