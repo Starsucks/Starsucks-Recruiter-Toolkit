@@ -1,5 +1,7 @@
 # Eric 英文写作 / English Writing
 
+[Toolkit 首页 / Toolkit home](../../README.md) · [完整更新记录 / Full changelog](CHANGELOG.md)
+
 用自然、准确、克制的英文说明事情，保留作者的声音与专业判断。
 
 Explain the work in natural, precise and restrained English, preserving the author’s voice and professional judgement.
@@ -96,3 +98,13 @@ First public package, based on English writing rules 1.0.0. The reference uses g
 来源方法 / Source method: 1.0.0 · 公开封装 / Public package: 2026.12.07-public.1
 
 ZIP SHA-256: `097d8de9c04f6ea4e83cf11707eb7c680ede9f4c21a5a9fdca1f78c874439a19`
+
+## 最近的文档更新 / Latest documentation update
+
+2026-12-07 · 2026.12.07-docs.1
+
+本次更新补上独立更新记录，并在详细说明中增加导航。工具在首页的介绍改为设计理念、用法、目标和当前局限，方便猎头选择。Skill 指令、运行方式和已发布 ZIP 没有变化，无需为这次文档修改重新下载。
+
+This update adds a dedicated changelog and navigation to the detailed guide. The homepage now summarises the design, use, goal and current limitations to help recruiters choose. Skill instructions, runtime behaviour and published ZIP files are unchanged; this documentation update does not require another download.
+
+[查看完整更新记录 / Read the full changelog](CHANGELOG.md)
