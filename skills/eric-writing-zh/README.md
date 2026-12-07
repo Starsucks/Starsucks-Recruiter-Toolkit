@@ -1,5 +1,7 @@
 # Eric 中文写作 / Chinese Writing
 
+[Toolkit 首页 / Toolkit home](../../README.md) · [完整更新记录 / Full changelog](CHANGELOG.md)
+
 把中文写得平实、清楚、有人情味，同时保留事实、判断和必要限定。
 
 Write clear, grounded Chinese with warmth, while preserving facts, judgement and necessary qualifications.
@@ -96,3 +98,13 @@ First public package, based on Chinese writing rules 1.0.0. It includes the main
 来源方法 / Source method: 1.0.0 · 公开封装 / Public package: 2026.12.07-public.1
 
 ZIP SHA-256: `ad6f8a00ac41c33f4271c8a5fdbac256e74d0069d52598087ff7435ffbcf2080`
+
+## 最近的文档更新 / Latest documentation update
+
+2026-12-07 · 2026.12.07-docs.1
+
+本次更新补上独立更新记录，并在详细说明中增加导航。工具在首页的介绍改为设计理念、用法、目标和当前局限，方便猎头选择。Skill 指令、运行方式和已发布 ZIP 没有变化，无需为这次文档修改重新下载。
+
+This update adds a dedicated changelog and navigation to the detailed guide. The homepage now summarises the design, use, goal and current limitations to help recruiters choose. Skill instructions, runtime behaviour and published ZIP files are unchanged; this documentation update does not require another download.
+
+[查看完整更新记录 / Read the full changelog](CHANGELOG.md)
