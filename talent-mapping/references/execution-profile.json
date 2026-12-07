@@ -1,0 +1,37 @@
+{
+  "id": "talent-mapping",
+  "name": "人物经历与职能 Mapping",
+  "unit": "confirmed person and relevant requested work episodes",
+  "goal": "Describe actual personal work and functions with identity and chronology.",
+  "steps": [
+    [
+      "Resolve identity",
+      "Authorized identity/alias and target list",
+      "Dedup, retain unresolved identities"
+    ],
+    [
+      "Read episodes",
+      "Person→episode→employer/function/evidence + period",
+      "Work/output/recipient/personal contribution"
+    ],
+    [
+      "Analyze functions",
+      "Work evidence + bounded reference",
+      "Evidence-grounded functions and partial temporal signals"
+    ],
+    [
+      "Deliver",
+      "Frozen people/episodes and gaps",
+      "Every requested unit accounted for"
+    ]
+  ],
+  "pitfalls": [
+    "Historical C++ retained beside recent Java",
+    "Historical skill does not prove current proficiency",
+    "Employer/JD/topic is not personal achievement"
+  ],
+  "contract_version": "0.1.0-rc2-portable-quality.1",
+  "status": "method_candidate_keep_business_canonical",
+  "output_protocol": "existing final and repairPatch unchanged",
+  "full_business_rule": "Load original selected skill. This profile links steps to data; it does not replace domain definitions."
+}
