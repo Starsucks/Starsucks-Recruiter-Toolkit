@@ -1,5 +1,7 @@
 # Talent Mapping · DeepSeek
 
+[Toolkit 首页 / Toolkit home](../../README.md) · [完整更新记录 / Full changelog](CHANGELOG.md)
+
 把分散的人员资料整理成有依据、可核对的团队人才图谱。
 
 Turn scattered people records into a sourced team map that a recruiter can check and use.
@@ -98,3 +100,12 @@ ZIP SHA-256: `9184f40a6af09ac98912bfbb93d36ce01f9b1c91e5a7b4d5d5884cfcf0bb0eb1`
 
 公开发布适配 / Public packaging: 2026.12.07-public.1。清理原宿主本地路径；研究方法和输入要求不变。Source-host local paths have been removed; the research method and required inputs are unchanged.
 
+## 最近的文档更新 / Latest documentation update
+
+2026-12-07 · 2026.12.07-docs.1
+
+本次更新补上独立更新记录，并在详细说明中增加导航。工具在首页的介绍改为设计理念、用法、目标和当前局限，方便猎头选择。Skill 指令、运行方式和已发布 ZIP 没有变化，无需为这次文档修改重新下载。
+
+This update adds a dedicated changelog and navigation to the detailed guide. The homepage now summarises the design, use, goal and current limitations to help recruiters choose. Skill instructions, runtime behaviour and published ZIP files are unchanged; this documentation update does not require another download.
+
+[查看完整更新记录 / Read the full changelog](CHANGELOG.md)
