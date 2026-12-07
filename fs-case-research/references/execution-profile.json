@@ -1,0 +1,37 @@
+{
+  "id": "fs-case-research",
+  "name": "JD / Case 条件与经历匹配",
+  "unit": "requirement × confirmed person/work episode",
+  "goal": "Interpret core needs, success criteria and evidence including useful partial support.",
+  "steps": [
+    [
+      "Extract needs",
+      "JD/approved clauses and origin",
+      "Required/preferred/unknown, explicit AND/OR and temporal logic"
+    ],
+    [
+      "Find evidence",
+      "Person→episode→source, employer/function/period",
+      "Criterion support/conflict/unknown"
+    ],
+    [
+      "Assess combination",
+      "Confirmed logic and admissible episodes",
+      "Keep legal alternatives and same-episode vs cumulative"
+    ],
+    [
+      "Deliver",
+      "Requested BU/universe/people denominator",
+      "Full requested mapping with useful partial evidence"
+    ]
+  ],
+  "pitfalls": [
+    "Inferred question cannot become mandatory",
+    "Missing evidence is not absent ability",
+    "Top K is not full market"
+  ],
+  "contract_version": "0.1.0-rc2-portable-quality.1",
+  "status": "method_candidate_keep_business_canonical",
+  "output_protocol": "existing final and repairPatch unchanged",
+  "full_business_rule": "Load original selected skill. This profile links steps to data; it does not replace domain definitions."
+}
