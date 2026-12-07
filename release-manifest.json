@@ -1,0 +1,124 @@
+{
+  "toolkit": "Starsucks' Recruiter Toolkit",
+  "repository": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit",
+  "date": "2026-12-07",
+  "page_baseline": "1.1.0",
+  "runtime_version": "1.2.1-local.1",
+  "updates": "manual",
+  "products": [
+    {
+      "id": "fs-client-research",
+      "name": "FS Client Research · DeepSeek",
+      "source_version": "2.0.3",
+      "source_fingerprint": null,
+      "tag": "fs-client-research-2026.12.07",
+      "upstream_release": "940022e7240533b2",
+      "upstream_zip_sha256": "3b919c450c206c815d31e74935d94f9b596f690c2ea965d57125e1ec2052696e",
+      "public_zip_sha256": "3b919c450c206c815d31e74935d94f9b596f690c2ea965d57125e1ec2052696e",
+      "public_packaging": "unchanged_original",
+      "download_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/fs-client-research-2026.12.07/fs-client-research.zip",
+      "release_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/tag/fs-client-research-2026.12.07",
+      "bytes": 58560
+    },
+    {
+      "id": "fs-case-research",
+      "name": "FS Case Research · DeepSeek",
+      "source_version": "1.2.0",
+      "source_fingerprint": null,
+      "tag": "fs-case-research-2026.12.07",
+      "upstream_release": "940022e7240533b2",
+      "upstream_zip_sha256": "3a53f370d8239732219ffd3e3c26b1364d49286fc8d156228cc5e448b55955a4",
+      "public_zip_sha256": "3a53f370d8239732219ffd3e3c26b1364d49286fc8d156228cc5e448b55955a4",
+      "public_packaging": "unchanged_original",
+      "download_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/fs-case-research-2026.12.07/fs-case-research.zip",
+      "release_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/tag/fs-case-research-2026.12.07",
+      "bytes": 70727
+    },
+    {
+      "id": "talent-mapping",
+      "name": "Talent Mapping · DeepSeek",
+      "source_version": "1.4.8",
+      "source_fingerprint": null,
+      "tag": "talent-mapping-2026.12.07",
+      "upstream_release": "940022e7240533b2",
+      "upstream_zip_sha256": "01d3b8bd0fbf0e8cf986b7da061c33a110fbbc3ccd2fa9e57e514fede862c11e",
+      "public_zip_sha256": "9184f40a6af09ac98912bfbb93d36ce01f9b1c91e5a7b4d5d5884cfcf0bb0eb1",
+      "public_packaging": "2026.12.07-public.1",
+      "download_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/talent-mapping-2026.12.07/talent-mapping.zip",
+      "release_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/tag/talent-mapping-2026.12.07",
+      "bytes": 103920
+    },
+    {
+      "id": "contact-finding",
+      "name": "Contact Finding · DeepSeek",
+      "source_version": "1.8.12",
+      "source_fingerprint": null,
+      "tag": "contact-finding-2026.12.07",
+      "upstream_release": "940022e7240533b2",
+      "upstream_zip_sha256": "36c361c7b28087aa4220d2a0e3f5447bf93c2930544147300d69a60c683924d7",
+      "public_zip_sha256": "d4fd445b9d8edf4558cd4165ce92e940c11c06d720c4ece6bd0ab62dcf35d656",
+      "public_packaging": "2026.12.07-public.1",
+      "download_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/contact-finding-2026.12.07/contact-finding.zip",
+      "release_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/tag/contact-finding-2026.12.07",
+      "bytes": 74434
+    },
+    {
+      "id": "candidate-bullet-points",
+      "name": "Candidate Bullet Points · DeepSeek",
+      "source_version": null,
+      "source_fingerprint": "a5f840ddddfb1854b020768fc3a46484432c8a4d2596ddf62647544e15943ef1",
+      "tag": "candidate-bullet-points-2026.12.07",
+      "upstream_release": "940022e7240533b2",
+      "upstream_zip_sha256": "45e7db6c920cccdb3e3cb3e586c9e39cf9da1dfd8c8b61813f11de72cbe813cf",
+      "public_zip_sha256": "45e7db6c920cccdb3e3cb3e586c9e39cf9da1dfd8c8b61813f11de72cbe813cf",
+      "public_packaging": "unchanged_original",
+      "download_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/candidate-bullet-points-2026.12.07/candidate-bullet-points.zip",
+      "release_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/tag/candidate-bullet-points-2026.12.07",
+      "bytes": 18285
+    }
+  ],
+  "public_packaging_changes": [
+    {
+      "skill": "talent-mapping",
+      "file": "talent-mapping/references/classification-and-screening.md",
+      "before_sha256": "4122b1692322a4cf4b6879ab45449d9aa7fd2d811c972bf82fbda709397319e3",
+      "after_sha256": "20414703bdb0c866dce67a8f96da7f92c127c579a4505fffe998441fa5bf91f9",
+      "change": "Remove a source-host absolute path; use Path.home for the existing local project-root default where applicable."
+    },
+    {
+      "skill": "talent-mapping",
+      "file": "talent-mapping/references/historical-learning.md",
+      "before_sha256": "7b39ebca931b3afb391f290af373df3b29f2363cbe1e29e00e12a8cfabdbc38c",
+      "after_sha256": "7707bac15f565823de6d447cac880b06d3704040b1c68ef26024728458bf4733",
+      "change": "Remove a source-host absolute path; use Path.home for the existing local project-root default where applicable."
+    },
+    {
+      "skill": "talent-mapping",
+      "file": "talent-mapping/references/judgment-and-training.md",
+      "before_sha256": "ca48f3cfe5e2eba9636a9f077ebb64c3a604bd3fd2cc63f7b0c6803841e50c27",
+      "after_sha256": "ed03db1ff7990e59bb4190d3a8c22c3a68fb9db36cc878d587be8c514a01b613",
+      "change": "Remove a source-host absolute path; use Path.home for the existing local project-root default where applicable."
+    },
+    {
+      "skill": "talent-mapping",
+      "file": "talent-mapping/scripts/artifact_contract.py",
+      "before_sha256": "6d6b4d3d1f1a1f0786dbf0088a452e190db5ffee1141b91824ab0bea8ef180af",
+      "after_sha256": "a72ecf166b2465c8447e1645f5be44ff319999e5a570326b063c325393c041ba",
+      "change": "Remove a source-host absolute path; use Path.home for the existing local project-root default where applicable."
+    },
+    {
+      "skill": "contact-finding",
+      "file": "contact-finding/references/historical-learning.md",
+      "before_sha256": "825dbd4b1cd7769749dac64dd14d58c247d0460e23f98ce7af2897484c1ba1e4",
+      "after_sha256": "277b45426d9d6c5071a8ff620734a978de35322fa72514a347cdf5de3237851c",
+      "change": "Remove a source-host absolute path; use Path.home for the existing local project-root default where applicable."
+    },
+    {
+      "skill": "contact-finding",
+      "file": "contact-finding/references/search-playbook.md",
+      "before_sha256": "4126fb59d2a74cb8c4b23de2433ec5e0d957516568c1a7f0361d578378218848",
+      "after_sha256": "5f19ab8bf9fb2b5f9aa4d410971cc457d1ad52b993ef57e7472986c4ffa492be",
+      "change": "Remove a source-host absolute path; use Path.home for the existing local project-root default where applicable."
+    }
+  ]
+}
