@@ -2,9 +2,9 @@
 
 [首页 / Home](../README.md) · [整体更新记录 / Toolkit history](../CHANGELOG.md)
 
-主页面解释整个 Toolkit 的目的，并帮助 Recruiter 选择工具。每项工具在 `skills/<工具名>/` 中维护自己的双语详细说明、AI 执行指令、流程图引用、例子和更新记录。不要按中文或英文拆成两个产品页或两个 Release。
+主页面解释整个 Toolkit 的目的，并帮助 Recruiter 选择工具。每项工具在 `<工具名>/` 中维护自己的双语详细说明、AI 执行指令、流程图、例子和更新记录。不要按中文或英文拆成两个产品页或两个 Release。
 
-The homepage explains the Toolkit’s purpose and helps recruiters choose a tool. Each tool maintains its bilingual guide, AI instructions, workflow references, examples and changelog under `skills/<tool-name>/`. Do not split a tool into separate Chinese and English product pages or Releases.
+The homepage explains the Toolkit’s purpose and helps recruiters choose a tool. Each tool maintains its bilingual guide, AI instructions, workflow diagrams, examples and changelog under `<tool-name>/`. Do not split a tool into separate Chinese and English product pages or Releases.
 
 ## 一次更新怎样完成 / How to make an update
 
@@ -23,8 +23,8 @@ The homepage explains the Toolkit’s purpose and helps recruiters choose a tool
 5. **更新该工具的下载与版本记录。** 为真正的新包核对文件与附件，记录实际 Release、ZIP 地址和哈希。历史 Release 保留原包；每项独立更新，不能用整仓库的 latest 链接推定每项工具的最新版。
    **Update that tool’s download and version record.** Check the new package and assets, then record its actual Release, ZIP URL and hash. Keep historical Release packages. Tools update independently; the repository-wide latest link is not each tool’s latest version.
 
-6. **检查首页与其他目录。** 只有用途、用法、目标、局限或工具清单变化时才改首页对应内容。新增工具采用独立目录；保留已有七项以及将来新增的其他工具，不以旧的五项导览覆盖全仓。整体结构变化写入根目录 `CHANGELOG.md`。
-   **Check the homepage and other directories.** Update the relevant summary when purpose, use, goals, limitations or the tool list changes. Add new tools in their own directories. Preserve all existing tools, including the two writing tools and any future additions; never overwrite the whole catalogue with an older five-tool overview. Record structural changes in the root changelog.
+6. **检查首页与其他目录。** 只有用途、用法、目标、局限或工具清单变化时才改首页对应内容。新增工具直接在仓库根目录建立独立文件夹，不再套一层 skills；保留已有七项以及将来新增的其他工具，不以旧的五项导览覆盖全仓。整体结构变化写入根目录 `CHANGELOG.md`。
+   **Check the homepage and other directories.** Update the relevant summary when purpose, use, goals, limitations or the tool list changes. Add new tools in their own folders directly at the repository root, without an intermediate skills directory. Preserve all existing tools, including the two writing tools and any future additions; never overwrite the whole catalogue with an older five-tool overview. Record structural changes in the root changelog.
 
 7. **检查后再发布并读回。** 核对双语正文、相对链接、图片和对应下载，更新 `SHA256SUMS`。发布后确认线上内容和附件与本次修改相符；文件检查通过不代表研究效果已经提高。
    **Check, publish and read back.** Review bilingual copy, relative links, images and matching downloads, and update `SHA256SUMS`. After publication, confirm that the online content and assets match the intended change. File checks do not demonstrate better research results.
