@@ -1,5 +1,7 @@
 # FS Case Research · DeepSeek
 
+[Toolkit 首页 / Toolkit home](../../README.md) · [完整更新记录 / Full changelog](CHANGELOG.md)
+
 把一项金融招聘需求拆成清楚的工作要求、来源公司范围和可执行的寻访方案。
 
 Turn a financial-services search brief into clear work requirements, a source-company universe and a practical search plan.
@@ -95,3 +97,13 @@ The current package retains the business method from FS Case Research 1.2.0. Its
 来源方法 / Source method: 1.2.0 · DeepSeek runtime: 1.2.1-local.1 · 页面基线 / Page baseline: 1.1.0
 
 ZIP SHA-256: `3a53f370d8239732219ffd3e3c26b1364d49286fc8d156228cc5e448b55955a4`
+
+## 最近的文档更新 / Latest documentation update
+
+2026-12-07 · 2026.12.07-docs.1
+
+本次更新补上独立更新记录，并在详细说明中增加导航。工具在首页的介绍改为设计理念、用法、目标和当前局限，方便猎头选择。Skill 指令、运行方式和已发布 ZIP 没有变化，无需为这次文档修改重新下载。
+
+This update adds a dedicated changelog and navigation to the detailed guide. The homepage now summarises the design, use, goal and current limitations to help recruiters choose. Skill instructions, runtime behaviour and published ZIP files are unchanged; this documentation update does not require another download.
+
+[查看完整更新记录 / Read the full changelog](CHANGELOG.md)
