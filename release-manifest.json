@@ -2,7 +2,7 @@
   "toolkit": "Starsucks' Recruiter Toolkit",
   "repository": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit",
   "date": "2026-12-07",
-  "page_baseline": "1.1.0",
+  "page_baseline": "1.2.0",
   "runtime_version": "1.2.1-local.1",
   "updates": "manual",
   "products": [
@@ -75,6 +75,32 @@
       "download_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/candidate-bullet-points-2026.12.07/candidate-bullet-points.zip",
       "release_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/tag/candidate-bullet-points-2026.12.07",
       "bytes": 18285
+    },
+    {
+      "id": "eric-writing-zh",
+      "name": "Eric 中文写作 / Chinese Writing",
+      "source_version": "1.0.0",
+      "source_fingerprint": "f561b0bfa88ab7deb60d85eaea8c8d62c33c088c1aa9199173a82e0fcea45e4e",
+      "tag": "eric-writing-zh-2026.12.07",
+      "public_zip_sha256": "ad6f8a00ac41c33f4271c8a5fdbac256e74d0069d52598087ff7435ffbcf2080",
+      "public_packaging": "2026.12.07-public.1",
+      "runtime": "instruction-only; model and host supplied by user",
+      "download_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/eric-writing-zh-2026.12.07/eric-writing-zh.zip",
+      "release_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/tag/eric-writing-zh-2026.12.07",
+      "bytes": 6784
+    },
+    {
+      "id": "eric-writing-en",
+      "name": "Eric 英文写作 / English Writing",
+      "source_version": "1.0.0",
+      "source_fingerprint": "37922bb7b4983fcd0b8ae2b3368c1dbf282c5909863cca50483c4911aab738d8",
+      "tag": "eric-writing-en-2026.12.07",
+      "public_zip_sha256": "097d8de9c04f6ea4e83cf11707eb7c680ede9f4c21a5a9fdca1f78c874439a19",
+      "public_packaging": "2026.12.07-public.1",
+      "runtime": "instruction-only; model and host supplied by user",
+      "download_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/download/eric-writing-en-2026.12.07/eric-writing-en.zip",
+      "release_url": "https://github.com/Starsucks/Starsucks-Recruiter-Toolkit/releases/tag/eric-writing-en-2026.12.07",
+      "bytes": 7089
     }
   ],
   "public_packaging_changes": [
@@ -119,6 +145,23 @@
       "before_sha256": "4126fb59d2a74cb8c4b23de2433ec5e0d957516568c1a7f0361d578378218848",
       "after_sha256": "5f19ab8bf9fb2b5f9aa4d410971cc457d1ad52b993ef57e7472986c4ffa492be",
       "change": "Remove a source-host absolute path; use Path.home for the existing local project-root default where applicable."
+    },
+    {
+      "skill": "eric-writing-zh",
+      "file": "references/voice-and-examples.md",
+      "source_sha256": "5a3a735a7692a770c3994fc4c513b1297d53365939698ef0c0b84d8f331b0e4b",
+      "public_sha256": "a76b6730ea3acf28f6614c50d2d8a0e1c43da7f65bb5be24bf2877d1367bb8cb",
+      "changed": true,
+      "change": "Omit private voice passages and unpublished project context; retain general editorial guidance."
+    },
+    {
+      "skill": "eric-writing-en",
+      "file": "references/voice-and-examples.md",
+      "source_sha256": "64ab1170c32aa4edf97be42171759ed1f22c8b116770712aa693e34d158a0915",
+      "public_sha256": "c243e4f7656bdf08b3ab838d15d4f94418f091154f6d0deb6820f859e8e98ac5",
+      "changed": true,
+      "change": "Omit private voice passages and unpublished project context; retain general editorial guidance."
     }
-  ]
+  ],
+  "runtime_scope": "runtime_version applies to the five research tools; writing skills are instruction-only"
 }
