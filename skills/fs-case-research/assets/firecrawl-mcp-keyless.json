@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "firecrawl-keyless": {
+      "type": "http",
+      "url": "https://mcp.firecrawl.dev/v2/mcp"
+    }
+  }
+}
