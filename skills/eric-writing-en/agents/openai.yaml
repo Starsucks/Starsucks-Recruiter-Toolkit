@@ -1,4 +1,0 @@
-interface:
-  display_name: "Eric English Writing"
-  short_description: "Write in Eric’s warm, plain and precise English voice"
-  default_prompt: "Use $eric-writing-en to draft or edit the following in my warm, plain-spoken English voice, preserving its meaning, facts and qualifications."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Eric 中文写作"
-  short_description: "按 Eric 的中文偏好写作与润色：温暖、朴实、具体，保留原意与事实"
-  default_prompt: "请用 $eric-writing-zh 按我的中文文风起草或润色以下内容，保留原意、事实及必要限定。"

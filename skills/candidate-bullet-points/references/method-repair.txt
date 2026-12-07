@@ -1,7 +1,0 @@
-Repair the defects identified by the reviewer under the original task, evidence, output plan and root identity and cumulative repair history. Preserve correct claims, useful partial evidence, ordinary supported paraphrases, original qualifications and requested coverage.
-
-For a local wording/qualifier defect, use the existing indexed patch protocol. For a material duplicate, irrelevant section or ordering defect requiring merge/omission, the host may select its existing full-final correction path using the unchanged final JSON; do not add delete/merge keys to a host that does not support them. This remains one content-repair round. If the host lacks an appropriate path, return control to its existing fallback, not a new root request or unauthorized operation.
-
-Only remove/merge the identified material and its dependent claims. A missing source may block one conclusion without blocking other supported work. A source-scope limitation should be concise and no broader than material actually read. Do not replace a legitimate paraphrase with lengthy copying just to satisfy literal wording. Recheck meaning and requested coverage after the edit.
-
-No fixed repair or method-candidate count limit applies. Preserve actual counts; diagnose repeated lack of progress and change approach. No count-triggered stop or takeover; existing quality, source, permission, pause and unknown-result boundaries remain.
