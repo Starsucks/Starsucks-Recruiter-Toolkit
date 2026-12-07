@@ -1,0 +1,33 @@
+{
+  "version": "portable-person-experience-1.0.0",
+  "parent_version": "mapping-experience-1.2.0",
+  "parent_policy_sha256": "7c6189afdc0cd53b77db62fe204431f17aebdb9872b2ddb3844d708fdd05bc77",
+  "source_lessons": [
+    {
+      "id": "mapping-evidence-and-delivery-v1",
+      "sha256": "073b8990781b036596fb32c321089a4895838a3f98c1d61033baad6f0bb8f66e",
+      "egress": "non_personal_methodology"
+    },
+    {
+      "id": "mapping-input-and-handoff-v1",
+      "sha256": "ed70d161be061d00acec396742be8e60995dabb66ab291758c62a8ec8d352f53",
+      "egress": "non_personal_methodology"
+    },
+    {
+      "id": "mapping-source-quality-and-progress-v1",
+      "sha256": "6f9e727f8d6f436f6a4bb33b6858bd73b2b3b3e0e24411c3a883b97ab60adf1e",
+      "egress": "non_personal_methodology"
+    }
+  ],
+  "skills": [
+    "talent-mapping",
+    "contact-finding"
+  ],
+  "text": "person-research.md",
+  "text_sha256": "ba5a7651f97e73db71de3c4c71dcc952f0dd0ad28478b3e07494122bb3b91f7e",
+  "load": "new task generation only",
+  "private_cases_included": false,
+  "native_failure_recovery_connected": false,
+  "independent_execution_deployed": false,
+  "real_request_loading_verified": false
+}

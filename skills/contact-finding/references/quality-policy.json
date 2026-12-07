@@ -1,0 +1,13 @@
+{
+  "version": "quality-driven-1.0.0",
+  "authority": "Eric global contract 1.2.0, 2026-12-06",
+  "canonical_sha256": "fb162dba4e08002d85e0148eb7026fe91ee95303c69c9e81fa0b56d8b2135d2b",
+  "fixed_repair_limit": null,
+  "cross_skill_limit": null,
+  "method_candidate_limit": null,
+  "count_triggered_takeover": false,
+  "history_preserved": true,
+  "unknown_remote_replay": false,
+  "resume_paused_or_terminal": false,
+  "publication_eligible": false
+}
