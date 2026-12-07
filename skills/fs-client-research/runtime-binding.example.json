@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "purpose": "human_readable_binding_template_not_tool_parameters_or_authorization",
+  "status": "unverified",
+  "knowledgeScope": null,
+  "nativeCollectionOrDocumentMapping": null,
+  "permissionAndModelAdmissionEvidence": null,
+  "audience": null,
+  "capabilities": {
+    "locate": null,
+    "readBody": null,
+    "readSection": null,
+    "continueRead": null,
+    "enumerateDeclaredMembers": null,
+    "reportVersionAndReadCoverage": null
+  },
+  "verifiedAt": null,
+  "note": "由当前宿主真实能力及授权填入私有运行配置；null 不等于获准，也不要求全部能力都存在。缺少章节读取时可读获准全文；缺少完整枚举时不能称完整来源集合。此模板不存密钥。"
+}
